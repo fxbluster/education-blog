@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block title %}Courses - Education Blog{% endblock %}
+
+{% block content %}
+<section class="page-head">
+    <h1>Courses</h1>
+    <p>A list of introductory courses with their difficulty level and expected duration.</p>
+</section>
+
+<section class="course-grid">
+    {% for course in courses %}
+    <article class="course-card">
+        <div class="course-top">
+            <span class="badge badge-{{ course.level_class }}">{{ course.level }}</span>
+            <span class="duration">{{ course.duration }}</span>
+        </div>
+        <h2>{{ course.title }}</h2>
+        <p>{{ course.description }}</p>
+    </article>
+    {% endfor %}
+</section>
+{% endblock %}

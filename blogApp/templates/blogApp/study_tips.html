@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block title %}Study Tips - Education Blog{% endblock %}
+
+{% block content %}
+<section class="page-head">
+    <h1>Study Tips</h1>
+    <p>Four short habits split into two groups to make daily studying easier.</p>
+</section>
+
+<section class="tip-groups">
+    {% for group in tip_groups %}
+    <div class="tip-group">
+        <h2>{{ group.group_name }}</h2>
+        <div class="tip-list">
+            {% for tip in group.tips %}
+            <div class="tip-item">
+                <h3>{{ tip.title }}</h3>
+                <p>{{ tip.text }}</p>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endfor %}
+</section>
+{% endblock %}

@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - Education Blog{% endblock %}
+
+{% block content %}
+<section class="intro-box">
+    <h1>Welcome to the Education Blog</h1>
+    <p>
+        This is a small blog about learning programming and building good study habits.
+        Here I collect short course outlines and simple tips that actually help when preparing
+        for classes and practical labs.
+    </p>
+    <p>
+        Use the links below to browse the available courses or check the study tips grouped by topic.
+    </p>
+    <div class="intro-links">
+        <a href="{% url 'courses' %}" class="btn btn-primary">View Courses</a>
+        <a href="{% url 'study_tips' %}" class="btn btn-outline">Read Study Tips</a>
+    </div>
+</section>
+
+<section class="highlights">
+    <div class="highlight-item">
+        <h2>Short Course Notes</h2>
+        <p>Clear outlines with level badges and realistic weekly durations.</p>
+    </div>
+    <div class="highlight-item">
+        <h2>Practical Study Tips</h2>
+        <p>Two simple groups focused on managing time and remembering what you read.</p>
+    </div>
+</section>
+{% endblock %}
